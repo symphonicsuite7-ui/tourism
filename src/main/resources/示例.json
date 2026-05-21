@@ -1,0 +1,160 @@
+{
+  "overview": {
+    "arrivalAirport": "北京首都国际机场（PEK）",
+    "departureAirport": "北京首都国际机场（PEK）",
+    "tripDuration": "7天6夜",
+    "policy": "适用俄罗斯公民240小时免签政策",
+    "transportation": "地铁 + 公交 + 共享单车",
+    "transportationCost": "约150元"
+  },
+  "itinerary": [
+    {
+      "day": "第1天",
+      "theme": "城市绿肺探索",
+      "events": [
+        {
+          "time": "09:00-10:30",
+          "activity": "抵达首都机场，前往市区",
+          "details": {
+            "transportation": "地铁"
+          }
+        },
+        {
+          "time": "11:00-15:00",
+          "activity": "奥林匹克森林公园",
+          "details": {
+            "highlights": "亚洲最大城中绿肺，夏季荷花遍野",
+            "transportation": "地铁8号线「奥林匹克公园站」（步行10分钟）"
+          }
+        },
+        {
+          "time": "15:30-18:00",
+        "activity": "北京动物园",
+        "details": {
+          "features": "大熊猫馆+热带雨林馆（室内避暑）",
+          "dining": "园内「熊猫咖啡厅」推荐熊猫造型甜品"
+        }
+        }
+      ]
+    },
+    {
+      "day": "第2天",
+      "theme": "皇家园林之旅",
+      "events": [
+        {
+          "time": "08:30-12:00",
+          "activity": "颐和园",
+          "details": {
+            "essence": "昆明湖划船+万寿山登高（建议租电瓶车）",
+            "transportation": "地铁4号线「北宫门站」"
+          }
+        },
+        {
+          "time": "14:00-17:00",
+          "activity": "圆明园",
+          "details": {
+            "history": "西洋楼遗址的荷花景观（6-8月最佳）",
+            "tip": "租借智能导览耳机了解遗址故事"
+          }
+        }
+      ]
+    },
+    {
+      "day": "第3天",
+      "theme": "山峦长城穿越",
+      "events": [
+        {
+          "time": "07:30-12:00",
+          "activity": "八达岭长城",
+          "details": {
+            "highlights": "乘景区小火车「水关段」登顶（减少体力消耗）",
+            "tip": "夏季紫外线强，建议携带登山杖"
+          }
+        },
+        {
+          "time": "14:00-17:00",
+          "activity": "十三陵水库",
+          "details": {
+            "features": "骑行环湖（景区提供自行车租赁）",
+            "tip": "下午4点逆光拍摄水面最佳"
+          }
+        }
+      ]
+    },
+    {
+      "day": "第4天",
+      "theme": "生态秘境",
+      "events": [
+        {
+          "time": "09:00-16:00",
+          "activity": "北京植物园+香山公园（联票游览）",
+          "details": {
+            "highlights": "春季山桃花溪（4月）、秋季红叶岭（10月）",
+            "transportation": "地铁10号线转公交634路"
+          }
+        }
+      ]
+    },
+    {
+      "day": "第5天",
+      "theme": "泃河流域探秘",
+      "events": [
+        {
+          "time": "08:00-17:00",
+          "activity": "慕田峪长城",
+          "details": {
+            "features": "人少景美，可选「西线野长城」徒步",
+            "transportation": "公交916快+景区接驳车（全程约2小时）"
+          }
+        }
+      ]
+    },
+    {
+      "day": "第6天",
+      "theme": "城市休闲日",
+      "events": [
+        {
+          "time": "09:00-12:00",
+          "activity": "朝阳公园",
+          "details": {
+            "features": "免费开放，可租船/骑行"
+          }
+        },
+        {
+          "time": "14:00-17:00",
+          "activity": "798艺术区",
+          "details": {
+            "essence": "从自然景观到现代艺术体验的转换"
+          }
+        }
+      ]
+    },
+    {
+      "day": "第7天",
+      "theme": "离境日",
+      "events": [
+        {
+          "time": "10:00-12:00",
+          "activity": "前门大街",
+          "details": {
+            "features": "最后购物：同仁堂（特产）、全聚德（打包带走）"
+          }
+        },
+        {
+          "time": "14:00",
+          "activity": "返回首都机场",
+          "details": {
+            "transportation": "按航班时间"
+          }
+        }
+      ]
+    }
+  ],
+  "tips": {
+    "visaValidity": "请在入境第7日18:00前离境",
+    "weatherPreparation": "当前北京22°C晴朗，建议携带防晒霜+轻便外套",
+    "transportTips": "下载「Metro大都会」APP可扫码乘坐所有公共交通",
+    "emergencyContact": "+86-10-12301（北京旅游咨询热线）",
+    "remarks": "需要中英双语版或调整景点顺序请随时告知！"
+  }
+}

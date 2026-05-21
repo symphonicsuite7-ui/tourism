@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.travel.mapper.CommentVoMapper">
+
+    <select id="getCommentByArticleId" resultType="com.travel.entity.vo.CommentVo">
+        SELECT forum_comment.article_id, user.first_name, user.last_name, user.avatar_url, forum_comment.content, forum_comment.create_time FROM forum_comment
+            LEFT JOIN user ON forum_comment.user_id = user.id WHERE article_id = #{articleId}
+    </select>
+
+</mapper>

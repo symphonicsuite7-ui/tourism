@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.travel.mapper.ForumVoMapper">
+
+    <select id="getAllArticle" resultType="com.travel.entity.vo.ForumVo">
+        SELECT forum_article.id, forum_article.title, forum_article.rich_content, forum_article.like_count, forum_article.category, forum_article.is_top, user.first_name, user.last_name, user.avatar_url  FROM forum_article
+            LEFT JOIN user ON forum_article.user_id = user.id;
+    </select>
+
+</mapper>
