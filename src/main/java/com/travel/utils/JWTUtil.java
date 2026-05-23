@@ -22,7 +22,7 @@ public class JWTUtil {
         return Jwts.builder()
                 .subject(subject)
                 .issuedAt(new Date(System.currentTimeMillis()))
-                .expiration(new Date(System.currentTimeMillis() + 1000 * 60 * 60 * 24 ))// 设置过期时间,30天
+                .expiration(new Date(System.currentTimeMillis() + 1000 * 60 * 60 * 24 ))// 设置过期时间,1天
                 .signWith(Keys.hmacShaKeyFor(SECRET_KEY.getBytes(StandardCharsets.UTF_8)))
                 .compact();
     }
